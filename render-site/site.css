@@ -270,7 +270,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible 
 .network-card-copy h3{font-size:25px;line-height:1.12;margin:0 0 10px}
 .network-card-copy p:not(.eyebrow){font:15px/1.55 Arial,sans-serif;margin:0 0 14px}
 .network-card-copy a{display:inline-block;color:#174c3a;font:700 13px/1.4 Arial,sans-serif;text-decoration-thickness:2px;text-underline-offset:3px}
-.network-card-sanusi{background:#f1c7dc}
 .partner-symbol{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-bottom:12px;border-radius:50%;background:#fff;border:2px solid var(--ink);font-size:26px}
 .partner-note{margin:28px 0 0;font:13px/1.5 Arial,sans-serif;color:#55534c}
 @media(max-width:900px){.partners-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
